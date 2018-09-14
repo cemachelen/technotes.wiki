@@ -13,5 +13,5 @@ Welcome to the technotes wiki!
 
 ### Python ###
 
-* Python flask
+* [Python flask](https://github.com/cemachelen/technotes/wiki/Python-Flask)
 
