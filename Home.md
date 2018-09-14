@@ -6,6 +6,12 @@ Welcome to the technotes wiki!
 
 ## Categories ##
 
+## Useful links ##
+
+* [Pyaos software carpentary](https://carpentrieslab.github.io/python-aos-lesson/)
+
+
 ### Python ###
 
 * Python flask
+
